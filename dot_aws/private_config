@@ -1,28 +1,28 @@
-[sso-session novee]
-sso_start_url = https://novee.awsapps.com/start
+[sso-session novee-io]
+sso_start_url = https://d-90663adb0e.awsapps.com/start
 sso_region = us-east-1
 sso_registration_scopes = sso:account:access
-[default]
-sso_session = novee
-sso_account_id = 905020614044
-sso_role_name = novee-developer-access
-region = us-east-1
-output = json
-cli_pager = cat 
-[profile dev]
-sso_session = novee
+
+[profile novee-dev]
+sso_session = novee-io
 sso_account_id = 794248400465
 sso_role_name = novee-rnd-access-dev
 region = us-east-1
-output = json
-[profile infra]
-sso_session = novee
+
+[profile novee-staging]
+sso_session = novee-io
+sso_account_id = 884408162255
+sso_role_name = novee-rnd-access-staging
+region = us-east-1
+
+[profile novee-prod]
+sso_session = novee-io
+sso_account_id = 362810260777
+sso_role_name = novee-rnd-access-prod
+region = us-east-1
+
+[profile novee-infra]
+sso_session = novee-io
 sso_account_id = 208760706591
 sso_role_name = novee-rnd-access-infra
-region = us-east-1
-output = json
-[profile admin]
-sso_session = novee
-sso_account_id = 905020614044
-sso_role_name = AdministratorAccess
 region = us-east-1

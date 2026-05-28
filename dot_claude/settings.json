@@ -60,10 +60,7 @@
     "compound-engineering@compound-engineering-plugin": true,
     "code-review@claude-plugins-official": true,
     "ralph-loop@claude-plugins-official": true,
-    "clangd-lsp@claude-plugins-official": true,
-    "figma@claude-plugins-official": false,
-    "vercel@claude-plugins-official": true,
-    "linear@claude-plugins-official": true
+    "clangd-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "trailofbits": {
@@ -92,6 +89,7 @@
     }
   },
   "alwaysThinkingEnabled": true,
+  "effortLevel": "high",
   "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "remoteControlAtStartup": false
